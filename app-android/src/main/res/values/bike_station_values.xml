@@ -9,8 +9,8 @@
     <string name="bike_station_color">E5007D</string> <!-- PINK -->
     <color name="bike_station_value1_color">#E5007D</color> <!-- PINK -->
     <color name="bike_station_value1_color_bg">#E5007D</color> <!-- PINK -->
-    <color name="bike_station_value1_sub_value1_color">#FF5500</color> <!-- ORANGE -->
-    <color name="bike_station_value1_sub_value1_color_bg">#FF5500</color> <!-- ORANGE -->
+    <color name="bike_station_value1_sub_value1_color">#FF8800</color> <!-- ORANGE -->
+    <color name="bike_station_value1_sub_value1_color_bg">#FF8800</color> <!-- ORANGE -->
     <color name="bike_station_value2_color">#FFFFFF</color> <!-- WHITE -->
     <color name="bike_station_value2_color_bg">#000000</color> <!-- BLACK -->
     <string name="bike_station_contact_us">https://velotoulouse.tisseo.fr/en/</string>
